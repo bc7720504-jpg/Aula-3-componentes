@@ -21,7 +21,7 @@ function App() {
                             <div className="indicadores">
                               <CartaoIndicador
                               titulo="Total de alunos"
-                              valor="1"
+                              valor="3"
                             />
 
                             <CartaoIndicador

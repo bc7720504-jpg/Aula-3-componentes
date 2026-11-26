@@ -6,6 +6,8 @@ import Professores from './pages/Professores'
 import { useState, useEffect } from 'react'
 import { supabase } from './supabase'
 import RotaProtegida from './components/RotaProtegida'
+import NovoAluno from './pages/NovoAluno'
+import EditarAluno from './pages/EditarAlunos'
 
 function App() {
     const [sessao, setSessao] = useState(null)
@@ -56,7 +58,23 @@ function App() {
             </RotaProtegida>
           } 
         />
-      </Routes>
+     <Route
+       path="/NovoAluno"
+       element={
+           <RotaProtegida sessao={sessao}>
+           <NovoAluno />
+         </RotaProtegida>
+          }
+        />
+        <Route
+  path="/EditarAluno/:id"
+  element={
+    <RotaProtegida sessao={sessao}>
+      <EditarAluno />
+    </RotaProtegida>
+          }
+       />
+       </Routes>
 
     </BrowserRouter>
   )
