@@ -50,7 +50,11 @@ function Aluno() {
             alert('Aluno atualizado com sucesso!')            
             navegar('/alunos')        
         }    
-    }    
+    }
+    
+    function Voltar() {
+    navegar('/alunos')
+}
     
     return (        
     <PaginaLayout>            
@@ -75,7 +79,11 @@ function Aluno() {
                         </div>                    
                         <button type="submit">                        
                             Salvar alterações                    
-                            </button>                
+                            </button>=
+                            <button type="button" onClick={Voltar}>
+                                Voltar
+                            </button>
+             
                             </form>            
                             </div>        
                             </PaginaLayout>    
